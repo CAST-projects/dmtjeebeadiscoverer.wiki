@@ -14,7 +14,7 @@ This extension should be used for weblogic applications when the *.work file is 
 
 ## This extension is compatible with:
 
-CAST AIP >8.2.x
+CAST AIP >8.0.x
 
 ## Supported DBMS servers
 
